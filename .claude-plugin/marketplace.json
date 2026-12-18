@@ -1,0 +1,15 @@
+{
+  "name": "memory-kit",
+  "description": "Memory Kit for Claude Code projects with local notes, handoffs and a knowledge index.",
+  "owner": {
+    "name": "awrshift"
+  },
+  "plugins": [
+    {
+      "name": "memory-kit",
+      "source": "./plugins/memory-kit",
+      "version": "8.6.0",
+      "description": "Scoped project memory, session handoffs and a knowledge index for Claude Code."
+    }
+  ]
+}
